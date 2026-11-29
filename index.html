@@ -1,685 +1,551 @@
-  <!DOCTYPE html>
-  <html lang="en" data-theme="dark">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Amel Kolasević — CV</title>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amel Kolasević — CV</title>
+  <meta name="description" content="Amel Kolasević, Software Engineering student from Travnik, Bosnia & Herzegovina.">
+  <meta name="theme-color" content="#121112">
+  <link rel="canonical" href="https://amel.kolasevic.com/">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
-    <link rel="canonical" href="https://amel.kolasevic.com/"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
 
-    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
-    <script defer src="https://cloud.umami.is/script.js" data-website-id="60e830ad-1af1-402f-8269-e2037281eca1"></script>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" />
+  <script>document.documentElement.classList.add('js');</script>
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="60e830ad-1af1-402f-8269-e2037281eca1"></script>
 
+  <link rel="stylesheet" href="style.css">
+</head>
 
-  </head>
+<body>
 
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks" aria-label="Sections">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-  <body>
+  <main>
 
-    <div class="progress-bar" id="progressBar"></div>
+    <section class="hero" id="top">
+      <div class="container">
+        <span class="status">Open to new opportunities</span>
+        <h1>Amel Kolasević</h1>
+        <p class="hero-role">Software Engineering student</p>
+        <p class="hero-place">Travnik, Bosnia & Herzegovina</p>
 
-    <nav>
-      <div class="nav-inner">
-        <a href="#hero" class="nav-logo">&lt;/&gt;</a>
-        <ul class="nav-links">
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-        <div class="nav-right">
-          <button class="hamburger" id="hamburger" aria-label="Menu">
-            <span></span><span></span><span></span>
-          </button>
+        <div class="hero-socials">
+          <a class="hero-social-link" href="https://www.linkedin.com/in/amel-kolasevi%C4%87-7a7657359/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin"></i> LinkedIn
+          </a>
+          <a class="hero-social-link" href="https://github.com/amel555k" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i> GitHub
+          </a>
+          <a class="hero-social-link" href="mailto:amel.kolasevic.24@size.ba" aria-label="Email">
+            <i class="fa-solid fa-envelope"></i> Email
+          </a>
+        </div>
+
+        <div class="hero-actions">
+          <a href="Amel_Kolasevic_CV.pdf" class="btn" download="Amel_Kolasevic_CV.pdf">
+            Download CV
+            <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+          </a>
         </div>
       </div>
-    </nav>
+    </section>
 
-    <div class="mobile-menu" id="mobileMenu">
-      <a href="#skills"   onclick="closeMobile()">Skills</a>
-      <a href="#projects" onclick="closeMobile()">Projects</a>
-      <a href="#about"    onclick="closeMobile()">About</a>
-      <a href="#contact"  onclick="closeMobile()">Contact</a>
-    </div>
+    <section class="section" id="projects">
+      <div class="container">
 
-    <main>
-
-      <section id="hero">
-        <div class="hero-inner">
-          <div class="hero-content fade-in">
-            <div class="hero-badge">Hi, I'm</div>
-            <h1 class="hero-name">Amel Kolasevic</h1>
-            <p class="hero-role">Software Engineering student</p>
-            <div class="hero-socials">
-              <a class="hero-social-link" href="https://www.linkedin.com/in/amel-kolasevi%C4%87-7a7657359/" target="_blank" rel="noopener" aria-label="LinkedIn">
-                <i class="fa-brands fa-linkedin"></i> LinkedIn
-              </a>
-              <a class="hero-social-link" href="https://github.com/amel555k" target="_blank" rel="noopener" aria-label="GitHub">
-                <i class="fa-brands fa-github"></i> GitHub
-              </a>
-              <a class="hero-social-link" href="mailto:amel.kolasevic.24@size.ba" aria-label="Email">
-                <i class="fa-solid fa-envelope"></i> Email
-              </a>
-            </div>
-            <div class="hero-cta">
-              <a href="#projects" class="btn-primary">
-                View Projects <i data-lucide="arrow-right" width="16" height="16"></i>
-              </a>
-            <a href="Amel_Kolasevic_CV.pdf" class="btn-outline" id="downloadCvBtn" download="Amel_Kolasevic_CV.pdf">
-              Download CV <i data-lucide="download" width="16" height="16"></i>
-            </a>
-            </div>
-          </div>
-
-          <div class="hero-visual fade-in" style="animation-delay:0.15s">
-            <div class="hero-code-card">
-              <div class="code-dots">
-                <span class="dot-red"></span>
-                <span class="dot-yellow"></span>
-                <span class="dot-green"></span>
-              </div>
-              <div class="code-line"><span class="code-keyword">const</span> <span class="code-var">developer</span> = {</div>
-              <div class="code-line code-indent"><span class="code-var">name</span>: <span class="code-string">"Amel Kolasević"</span>,</div>
-              <div class="code-line code-indent"><span class="code-var">role</span>: <span class="code-string">"Software Engineer student"</span>,</div>
-              <div class="code-line code-indent"><span class="code-var">skills</span>: [<span class="code-string">"C#"</span>, <span class="code-string">"Kotlin"</span>, <span class="code-string">"Figma"</span>],</div>
-              <div class="code-line code-indent"><span class="code-var">available</span>: <span class="code-keyword">true</span>,</div>
-              <div class="code-line">};</div>
-              <br>
-              <div class="code-line"><span class="code-comment">// Open to new opportunities</span></div>
-              <div class="code-line"><span class="code-keyword">export default</span> <span class="code-var">developer</span>;</div>
-            </div>
-            <div class="dot-grid dot-grid-hero"></div>
-          </div>
+        <div class="section-head reveal">
+          <span class="label">What I've built</span>
+          <h2 class="section-title">Projects</h2>
         </div>
-      </section>
 
+        <div class="group reveal">
+          <h3 class="group-title">Mobile apps</h3>
 
-
-      <section id="projects">
-        <span class="section-label">What I've built</span>
-        <h2 class="section-title">Projects</h2>
-        <hr class="section-divider" />
-
-        <div class="projects-grid fade-in">
-
-  <div class="project-card" onclick="handleCardClick(event, this)">
-            <div class="project-card-header">
-          <div class="project-icon">
-            <img src="images/roadflow/ikonica.png" alt="RoadFlow icon" width="64" height="64">
-          </div>
-              <div class="project-info">
-                <h3>RoadFlow</h3>
-                <div class="project-desc-lines">
-                  <div class="project-desc-line"></div>
-                  <div class="project-desc-line"></div>
-                </div>
-                <div class="project-tags">
-                  <span class="tag">Kotlin</span>
-                  <span class="tag">Jetpack Compose</span>
-                  <span class="tag">Android</span>
-                  <span class="tag">MapTiler</span>
-                </div>
-              </div>
-              <div class="project-arrow">
-                <i data-lucide="arrow-right" width="20" height="20"></i>
-              </div>
+          <div class="showcase" id="showcase">
+            <div class="sc-info"></div>
+            <div class="sc-hint" aria-hidden="true">
+              <svg width="140" height="24" viewBox="0 0 140 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M138 12H4"/><path d="m12 4-8 8 8 8"/></svg>
             </div>
 
-            <a class="project-github-link" href="https://play.google.com/store/apps/details?id=com.amko.roadflow" target="_blank" rel="noopener" onclick="event.stopPropagation()">
-              <i class="fa-brands fa-android"></i> Download
-            </a>
+            <div class="sc-device">
+              <div class="phone">
+                <div class="phone-screen">
 
-            <div class="project-details">
-              <div class="project-details-inner">
-                <div class="project-details-content">
-                  <div class="project-details-body">
-                    <div class="project-details-text">
+                  <div class="ps-home">
+                    <div class="ps-status">
+                      <svg width="54" height="12" viewBox="0 0 54 12" fill="currentColor" aria-hidden="true">
+                        <rect x="0" y="8" width="3" height="4" rx="1"/>
+                        <rect x="5" y="5.5" width="3" height="6.5" rx="1"/>
+                        <rect x="10" y="3" width="3" height="9" rx="1"/>
+                        <rect x="15" y=".5" width="3" height="11.5" rx="1"/>
+                        <path d="M29 12 22.6 5.3a9 9 0 0 1 12.8 0Z"/>
+                        <rect x="38.5" y="1.5" width="12" height="9" rx="2" fill="none" stroke="currentColor"/>
+                        <rect x="40.5" y="3.5" width="7" height="5" rx="1"/>
+                        <rect x="51.5" y="4.5" width="1.5" height="3" rx=".5"/>
+                      </svg>
+                    </div>
+
+                    <div class="ps-grid">
+                      <button class="ps-tile" type="button" data-open="roadflow" aria-label="Open RoadFlow">
+                        <span class="ps-icon"><img src="images/roadflow/ikonica.png" alt="" width="54" height="54"></span>
+                        <span class="ps-label">RoadFlow</span>
+                      </button>
+                      <button class="ps-tile" type="button" data-open="nina" aria-label="Open Frizerski studio Nina">
+                        <span class="ps-icon"><img src="images/fstudionina/ikonica.png" alt="" width="54" height="54"></span>
+                        <span class="ps-label">Studio Nina</span>
+                      </button>
+                      <button class="ps-tile" type="button" data-open="sehara" aria-label="Open Sehara Cloud">
+                        <span class="ps-icon"><img src="images/seharacloud/ikonica.svg" alt="" width="54" height="54"></span>
+                        <span class="ps-label">Sehara Cloud</span>
+                      </button>
+                      <button class="ps-tile" type="button" data-open="easypeasy" aria-label="Open Easy Peasy">
+                        <span class="ps-icon"><img src="images/easypeasy/ikonica.png" alt="" width="54" height="54"></span>
+                        <span class="ps-label">Easy Peasy</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="ps-app" hidden>
+                    <div class="ps-viewport">
+                      <div class="ps-track"></div>
+                    </div>
+                  </div>
+                </div>
+                <button class="phone-homebar" type="button" aria-label="Back to home screen">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                </button>
+              </div>
+
+              <div class="phone-controls">
+                <button class="pc-btn pc-prev" type="button" aria-label="Previous screen" disabled>←</button>
+                <span class="pc-label" aria-live="polite">Tap an app to open it</span>
+                <button class="pc-btn pc-next" type="button" aria-label="Next screen" disabled>→</button>
+              </div>
+              <div class="pc-dots"></div>
+            </div>
+          </div>
+
+          <div class="apps-list">
+
+            <article class="proj app" id="roadflow" data-app="roadflow">
+              <h4 class="proj-h">
+                <button class="proj-toggle" type="button" aria-expanded="false" aria-controls="panel-roadflow">
+                  <span class="proj-icon"><img src="images/roadflow/ikonica.png" alt="" width="44" height="44"></span>
+                  <span class="proj-text">
+                    <span class="proj-name">RoadFlow</span>
+                    <span class="proj-meta">Kotlin · Jetpack Compose · Android</span>
+                  </span>
+                  <span class="proj-chev" aria-hidden="true"></span>
+                </button>
+              </h4>
+              <div class="proj-panel" id="panel-roadflow">
+                <div class="proj-inner">
+                  <div class="proj-body">
+                    <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Android</li><li>MapTiler</li></ul>
+                    <div class="proj-desc">
                       <p>This application was developed to provide drivers with reliable, real-time information on both mobile and stationary speed cameras. The core of the app is built around a verified data source that undergoes automatic daily updates, ensuring the information stays current without manual intervention. Users can navigate through a clean list view of active locations or switch to a dedicated tracking mode for a more dynamic experience while on the road. To maximize accessibility, a custom home screen widget was implemented, allowing users to pin their two favorite cities for instant monitoring at a glance.</p>
                     </div>
-                    <div class="project-slider-col" onclick="event.stopPropagation()">
-                      <div class="project-slider" data-count="7">
-                        <div class="slider-track-wrapper">
-                          <div class="slider-track">
-                            <img src="images/roadflow/skrin1.png"  alt="RoadFlow list of radars " />
-                            <img src="images/roadflow/skrin2.png"    alt="RoadFlow notifications" />
-                            <img src="images/roadflow/skrin3.png"  alt="RoadFlow navigation" />
-                            <img src="images/roadflow/skrin4.png"  alt="RoadFlow radar on map" />
-                            <img src="images/roadflow/skrin5.png"  alt="RoadFlow history" />
-                            <img src="images/roadflow/skrin6.png"  alt="RoadFlow traffic fines" />
-                            <img src="images/roadflow/skrin7.png"  alt="RoadFlow widget and shortcuts" />
-                          </div>
-                        </div>
-                        <button class="slider-btn prev" onclick="slideMove(event, this, -1)"><i class="fa-solid fa-chevron-left"></i></button>
-                        <button class="slider-btn next" onclick="slideMove(event, this,  1)"><i class="fa-solid fa-chevron-right"></i></button>
-                        <div class="slider-dots">
-                          <div class="slider-dot active" onclick="slideTo(event, this, 0)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 1)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 2)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 3)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 4)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 5)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 6)"></div>
+                    <a class="btn btn--sm proj-link" href="https://play.google.com/store/apps/details?id=com.amko.roadflow" target="_blank" rel="noopener"><i class="fa-brands fa-android"></i> Download</a>
+
+                    <div class="gallery gallery--single" data-gallery>
+                      <div class="track" role="region" aria-label="RoadFlow screenshots" tabindex="0">
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/roadflow/skrin1.png" alt="RoadFlow list of radars" width="1151" height="2494" loading="lazy" decoding="async" draggable="false"></button><figcaption>List of radars</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/roadflow/skrin2.png" alt="RoadFlow notifications" width="1176" height="2493" loading="lazy" decoding="async" draggable="false"></button><figcaption>Notifications</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/roadflow/skrin3.png" alt="RoadFlow navigation" width="1151" height="2494" loading="lazy" decoding="async" draggable="false"></button><figcaption>Navigation</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/roadflow/skrin4.png" alt="RoadFlow radar on map" width="1151" height="2494" loading="lazy" decoding="async" draggable="false"></button><figcaption>Radar on map</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/roadflow/skrin5.png" alt="RoadFlow history" width="1151" height="2494" loading="lazy" decoding="async" draggable="false"></button><figcaption>History</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/roadflow/skrin6.png" alt="RoadFlow traffic fines" width="1176" height="2493" loading="lazy" decoding="async" draggable="false"></button><figcaption>Traffic fines</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/roadflow/skrin7.png" alt="RoadFlow widget and shortcuts" width="1176" height="2493" loading="lazy" decoding="async" draggable="false"></button><figcaption>Widget and shortcuts</figcaption></figure>
+                      </div>
+                      <div class="g-bar">
+                        <span class="g-count">7 screens</span>
+                        <div class="g-progress"><div class="g-thumb"></div></div>
+                        <div class="g-btns">
+                          <button class="g-btn" type="button" data-dir="-1" aria-label="Previous screens">←</button>
+                          <button class="g-btn" type="button" data-dir="1" aria-label="Next screens">→</button>
                         </div>
                       </div>
                     </div>
                   </div>
                 </div>
               </div>
-            </div>
-          </div>
+            </article>
 
-            <div class="project-card" onclick="handleCardClick(event, this)">
-            <div class="project-card-header">
-              <div class="project-icon">
-                <img src="images/fstudionina/ikonica.png" alt="FStudio Nina icon" width="64" height="64">
-              </div>
-              <div class="project-info">
-                <h3>Frizerski studio Nina</h3>
-                <div class="project-desc-lines">
-                  <div class="project-desc-line"></div>
-                  <div class="project-desc-line"></div>
-                </div>
-                <div class="project-tags">
-                  <span class="tag">Kotlin</span>
-                  <span class="tag">Android</span>
-                  <span class="tag">Jetpack Compose</span>
-                  <span class="tag">Firebase</span>
-                  <span class="tag">Google Drive API</span>
-                </div>
-              </div>
-              <div class="project-arrow">
-                <i data-lucide="arrow-right" width="20" height="20"></i>
-              </div>
-            </div>
-
-            <a class="project-github-link" href="https://github.com/amel555k/Frizerski-studio-Nina" target="_blank" rel="noopener" onclick="event.stopPropagation()">
-              <i class="fa-brands fa-github"></i> View on GitHub
-            </a>
-
-            <div class="project-details">
-              <div class="project-details-inner">
-                <div class="project-details-content">
-                  <div class="project-details-body">
-                    <div class="project-details-text">
-                      <p>Frizerski studio Nina is a Kotlin Android app designed to replace paper scheduling for a local hair salon...</p>
-                      <p>Appointments are persisted in Firebase Firestore with real-time updates...</p>
+            <article class="proj app" id="nina" data-app="nina">
+              <h4 class="proj-h">
+                <button class="proj-toggle" type="button" aria-expanded="false" aria-controls="panel-nina">
+                  <span class="proj-icon"><img src="images/fstudionina/ikonica.png" alt="" width="44" height="44"></span>
+                  <span class="proj-text">
+                    <span class="proj-name">Frizerski studio Nina</span>
+                    <span class="proj-meta">Kotlin · Jetpack Compose · Firebase</span>
+                  </span>
+                  <span class="proj-chev" aria-hidden="true"></span>
+                </button>
+              </h4>
+              <div class="proj-panel" id="panel-nina">
+                <div class="proj-inner">
+                  <div class="proj-body">
+                    <ul class="tags"><li>Kotlin</li><li>Android</li><li>Jetpack Compose</li><li>Firebase</li><li>Google Drive API</li></ul>
+                    <div class="proj-desc">
+                      <p>Frizerski studio Nina is a Kotlin Android app designed to replace paper scheduling for a local hair salon. Instead of a notebook at the front desk, every appointment is created, edited and checked directly in the app, with a day schedule sheet that shows the whole working day at a glance and a client list that keeps track of regular customers.</p>
+                      <p>Appointments are persisted in Firebase Firestore with real-time updates, so every change is visible immediately. Each appointment has its own detail view, while weekly, monthly and yearly statistics give the salon a clear overview of how busy it has been over time.</p>
                     </div>
+                    <a class="btn btn--sm proj-link" href="https://github.com/amel555k/Frizerski-studio-Nina" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a>
 
-                    <div class="project-slider-col" onclick="event.stopPropagation()">
-                      <div class="project-slider" data-count="7">
-                        <div class="slider-track-wrapper">
-                          <div class="slider-track">
-                            <img src="images/fstudionina/homepage.jpg" alt="Fstudio nina homepage" />
-                            <img src="images/fstudionina/dayschedulesheet.jpg" alt="Fstudio nina day schedule sheet" />
-                            <img src="images/fstudionina/clientlist.jpg" alt="Fstudio Nina client list" />
-                            <img src="images/fstudionina/appointmentdetail.jpg" alt="Fstudio Nina appointment details" />
-                            <img src="images/fstudionina/yearly.jpg" alt="Fstudio Nina yearly statistics" />
-                            <img src="images/fstudionina/monthly.jpg" alt="Fstudio Nina monthly statistics" />
-                            <img src="images/fstudionina/weekly.jpg" alt="Fstudio Nina weekly statistics" />
-                          </div>
-                        </div>
-                        <button class="slider-btn prev" onclick="slideMove(event, this, -1)"><i class="fa-solid fa-chevron-left"></i></button>
-                        <button class="slider-btn next" onclick="slideMove(event, this,  1)"><i class="fa-solid fa-chevron-right"></i></button>
-                        <div class="slider-dots">
-                          <div class="slider-dot active" onclick="slideTo(event, this, 0)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 1)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 2)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 3)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 4)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 5)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 6)"></div>
+                    <div class="gallery gallery--single" data-gallery>
+                      <div class="track" role="region" aria-label="Frizerski studio Nina screenshots" tabindex="0">
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/fstudionina/homepage.jpg" alt="Fstudio Nina homepage" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Homepage</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/fstudionina/dayschedulesheet.jpg" alt="Fstudio Nina day schedule sheet" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Day schedule</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/fstudionina/clientlist.jpg" alt="Fstudio Nina client list" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Client list</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/fstudionina/appointmentdetail.jpg" alt="Fstudio Nina appointment details" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Appointment details</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/fstudionina/yearly.jpg" alt="Fstudio Nina yearly statistics" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Yearly statistics</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/fstudionina/monthly.jpg" alt="Fstudio Nina monthly statistics" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Monthly statistics</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/fstudionina/weekly.jpg" alt="Fstudio Nina weekly statistics" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Weekly statistics</figcaption></figure>
+                      </div>
+                      <div class="g-bar">
+                        <span class="g-count">7 screens</span>
+                        <div class="g-progress"><div class="g-thumb"></div></div>
+                        <div class="g-btns">
+                          <button class="g-btn" type="button" data-dir="-1" aria-label="Previous screens">←</button>
+                          <button class="g-btn" type="button" data-dir="1" aria-label="Next screens">→</button>
                         </div>
                       </div>
-                    </div> </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="project-card" onclick="handleCardClick(event, this)">
-            <div class="project-card-header">
-              <div class="project-icon">
-                <img src="images/seharacloud/ikonica.svg" alt="SeharaCloud icon" width="64" height="64">
-              </div>
-              <div class="project-info">
-                <h3>Sehara Cloud</h3>
-                <div class="project-desc-lines">
-                  <div class="project-desc-line"></div>
-                  <div class="project-desc-line"></div>
-                </div>
-                <div class="project-tags">
-                  <span class="tag">Kotlin</span>
-                  <span class="tag">Jetpack Compose</span>
-                  <span class="tag">C#</span>
-                  <span class="tag">PostgreSQL</span>
-                  <span class="tag">Linux server</span>
-                  <span class="tag">Cloudflare</span>
-                </div>
-              </div>
-              <div class="project-arrow">
-                <i data-lucide="arrow-right" width="20" height="20"></i>
-              </div>
-            </div>
-
-            <a class="project-github-link" href="https://github.com/SamerKolasevic29/SeharaCloud" target="_blank" rel="noopener" onclick="event.stopPropagation()">
-              <i class="fa-brands fa-github"></i> View on GitHub
-            </a>
-
-            <div class="project-details">
-              <div class="project-details-inner">
-                <div class="project-details-content">
-                  <div class="project-details-body">
-                    <div class="project-details-text">
-                    <p>SeharaCloud Mobile is a native Android application designed to seamlessly interact with a self-hosted media cloud, bringing personal music, video, document, and photo libraries straight to mobile devices. Built with a modern MVVM architecture and StateFlow, the app features background audio playback with lock-screen controls, media streaming, and an integrated multi-mode video player. It includes a built-in document viewer with zoom capabilities, an intuitive photo gallery with full-screen viewing, and custom locale-aware sorting to ensure seamless navigation across all media types.</p>
-                      
                     </div>
-
-                        <div class="project-slider-col" onclick="event.stopPropagation()">
-                      <div class="project-slider" data-count="12">
-                        <div class="slider-track-wrapper">
-                          <div class="slider-track">
-                            <img src="images/seharacloud/homescreen.jpg" alt="SeharaCloud homepage" />
-                            <img src="images/seharacloud/musichomescreen.jpg" alt="SeharaCloud music home page"/>
-                            <img src="images/seharacloud/musicplayer.jpg" alt="SeharaCloud music player"/>
-                            <img src="images/seharacloud/musiclist.jpg" alt="SeharaCloud music list"/>
-                            <img src="images/seharacloud/artistscreen.jpg" alt="SeharaCloud artist screen"/>
-                            <img src="images/seharacloud/artistlistscreen.jpg" alt="SeharaCloud artist list page"/>
-                            <img src="images/seharacloud/videohomescreen.jpg" alt="SeharaCloud video home page"/>
-                            <img src="images/seharacloud/videoplayer.jpg" alt="SeharaCloud vidoe player"/>
-                            <img src="images/seharacloud/photogrid.jpg" alt="SeharaCloud photo grid"/>
-                            <img src="images/seharacloud/photoviewer.jpg" alt="SeharaCloud photo viewer"/>
-                            <img src="images/seharacloud/docshomescreen.jpg" alt="SeharaCloud docs home page"/>
-                            <img src="images/seharacloud/docsviewer.jpg" alt="SeharaCloud docs viewer"/>
-                          </div>
-                        </div>
-                        <button class="slider-btn prev" onclick="slideMove(event, this, -1)"><i class="fa-solid fa-chevron-left"></i></button>
-                        <button class="slider-btn next" onclick="slideMove(event, this,  1)"><i class="fa-solid fa-chevron-right"></i></button>
-                        <div class="slider-dots">
-                          <div class="slider-dot active" onclick="slideTo(event, this, 0)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 1)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 2)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 3)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 4)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 5)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 6)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 7)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 8)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 9)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 10)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 11)"></div>
-                        </div>
-                      </div>
-                    </div> 
                   </div>
                 </div>
               </div>
-            </div>
-          </div>
+            </article>
 
-          <div class="project-card" onclick="handleCardClick(event, this)">
-            <div class="project-card-header">
-              <div class="project-icon">
-                <img src="images/easypeasy/ikonica.png" alt="Easy Peasy icon" width="64" height="64">
-              </div>
-              <div class="project-info">
-                <h3>Easy Peasy</h3>
-                <div class="project-desc-lines">
-                  <div class="project-desc-line"></div>
-                  <div class="project-desc-line"></div>
+            <article class="proj app" id="sehara" data-app="sehara">
+              <h4 class="proj-h">
+                <button class="proj-toggle" type="button" aria-expanded="false" aria-controls="panel-sehara">
+                  <span class="proj-icon"><img src="images/seharacloud/ikonica.svg" alt="" width="44" height="44"></span>
+                  <span class="proj-text">
+                    <span class="proj-name">Sehara Cloud</span>
+                    <span class="proj-meta">Kotlin · C# · PostgreSQL</span>
+                  </span>
+                  <span class="proj-chev" aria-hidden="true"></span>
+                </button>
+              </h4>
+              <div class="proj-panel" id="panel-sehara">
+                <div class="proj-inner">
+                  <div class="proj-body">
+                    <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>C#</li><li>PostgreSQL</li><li>Linux server</li><li>Cloudflare</li></ul>
+                    <div class="proj-desc">
+                      <p>SeharaCloud Mobile is a native Android application designed to seamlessly interact with a self-hosted media cloud, bringing personal music, video, document, and photo libraries straight to mobile devices. Built with a modern MVVM architecture and StateFlow, the app features background audio playback with lock-screen controls, media streaming, and an integrated multi-mode video player. It includes a built-in document viewer with zoom capabilities, an intuitive photo gallery with full-screen viewing, and custom locale-aware sorting to ensure seamless navigation across all media types.</p>
+                    </div>
+                    <a class="btn btn--sm proj-link" href="https://github.com/SamerKolasevic29/SeharaCloud" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a>
+
+                    <div class="gallery gallery--single" data-gallery>
+                      <div class="track" role="region" aria-label="Sehara Cloud screenshots" tabindex="0">
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/seharacloud/homescreen.jpg" alt="SeharaCloud homepage" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Homepage</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/seharacloud/musichomescreen.jpg" alt="SeharaCloud music home page" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Music</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/seharacloud/musicplayer.jpg" alt="SeharaCloud music player" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Music player</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/seharacloud/musiclist.jpg" alt="SeharaCloud music list" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Music list</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/seharacloud/artistscreen.jpg" alt="SeharaCloud artist screen" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Artist</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/seharacloud/artistlistscreen.jpg" alt="SeharaCloud artist list page" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Artist list</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/seharacloud/videohomescreen.jpg" alt="SeharaCloud video home page" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Video</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/seharacloud/videoplayer.jpg" alt="SeharaCloud video player" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Video player</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/seharacloud/photogrid.jpg" alt="SeharaCloud photo grid" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Photo grid</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/seharacloud/photoviewer.jpg" alt="SeharaCloud photo viewer" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Photo viewer</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/seharacloud/docshomescreen.jpg" alt="SeharaCloud docs home page" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Documents</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/seharacloud/docsviewer.jpg" alt="SeharaCloud docs viewer" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Document viewer</figcaption></figure>
+                      </div>
+                      <div class="g-bar">
+                        <span class="g-count">12 screens</span>
+                        <div class="g-progress"><div class="g-thumb"></div></div>
+                        <div class="g-btns">
+                          <button class="g-btn" type="button" data-dir="-1" aria-label="Previous screens">←</button>
+                          <button class="g-btn" type="button" data-dir="1" aria-label="Next screens">→</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
                 </div>
-                <div class="project-tags">
-                  <span class="tag">.NET MAUI</span>
-                  <span class="tag">C#</span>
-                  <span class="tag">XAML</span>
-                  <span class="tag">Firebase</span>
-                </div>
               </div>
-              <div class="project-arrow">
-                <i data-lucide="arrow-right" width="20" height="20"></i>
-              </div>
-            </div>
+            </article>
 
-            <a class="project-github-link" href="https://github.com/amel555k/EasyPeasyOrderApp" target="_blank" rel="noopener" onclick="event.stopPropagation()">
-              <i class="fa-brands fa-github"></i> View on GitHub
-            </a>
-
-            <div class="project-details">
-              <div class="project-details-inner">
-                <div class="project-details-content">
-                  <div class="project-details-body">
-                    <div class="project-details-text">
+            <article class="proj app" id="easypeasy" data-app="easypeasy">
+              <h4 class="proj-h">
+                <button class="proj-toggle" type="button" aria-expanded="false" aria-controls="panel-easypeasy">
+                  <span class="proj-icon"><img src="images/easypeasy/ikonica.png" alt="" width="44" height="44"></span>
+                  <span class="proj-text">
+                    <span class="proj-name">Easy Peasy</span>
+                    <span class="proj-meta">.NET MAUI · C# · Firebase</span>
+                  </span>
+                  <span class="proj-chev" aria-hidden="true"></span>
+                </button>
+              </h4>
+              <div class="proj-panel" id="panel-easypeasy">
+                <div class="proj-inner">
+                  <div class="proj-body">
+                    <ul class="tags"><li>.NET MAUI</li><li>C#</li><li>XAML</li><li>Firebase</li></ul>
+                    <div class="proj-desc">
                       <p>Easy Peasy is a mobile food ordering app designed for a smooth and intuitive experience. Users can browse available menus, place orders with ease, and manage their personal profile. A dedicated recent orders section lets users revisit their order history and reorder previous meals in just a few taps.</p>
                     </div>
-                    <div class="project-slider-col" onclick="event.stopPropagation()">
-                      <div class="project-slider" data-count="9">
-                        <div class="slider-track-wrapper">
-                          <div class="slider-track">
-                            <img src="images/easypeasy/loginpage.jpg" alt="Easy Peasy loginpage" />
-                            <img src="images/easypeasy/homepage.jpg" alt="Easy Peasy homepage" />
-                            <img src="images/easypeasy/ponudapage.jpg" alt="Easy Peasy menupage" />
-                            <img src="images/easypeasy/dogspage.jpg" alt="Easy Peasy hotdogs page" />
-                            <img src="images/easypeasy/detailspage.jpg" alt="Easy Peasy item details" />
-                            <img src="images/easypeasy/recentpage.jpg" alt="Easy Peasy recent orders page" />
-                            <img src="images/easypeasy/orderpage.jpg" alt="Easy Peasy order page" />
-                            <img src="images/easypeasy/aboutpage.jpg" alt="Easy Peasy about page" />
-                            <img src="images/easypeasy/profilepage.jpg" alt="Easy Peasy profile page" />
-                          </div>
-                        </div>
-                        <button class="slider-btn prev" onclick="slideMove(event, this, -1)"><i class="fa-solid fa-chevron-left"></i></button>
-                        <button class="slider-btn next" onclick="slideMove(event, this,  1)"><i class="fa-solid fa-chevron-right"></i></button>
-                        <div class="slider-dots">
-                          <div class="slider-dot active" onclick="slideTo(event, this, 0)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 1)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 2)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 3)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 4)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 5)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 6)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 7)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 8)"></div>
+                    <a class="btn btn--sm proj-link" href="https://github.com/amel555k/EasyPeasyOrderApp" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a>
+
+                    <div class="gallery gallery--single" data-gallery>
+                      <div class="track" role="region" aria-label="Easy Peasy screenshots" tabindex="0">
+
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/easypeasy/homepage.jpg" alt="Easy Peasy homepage" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Homepage</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/easypeasy/ponudapage.jpg" alt="Easy Peasy menu page" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Menu</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/easypeasy/dogspage.jpg" alt="Easy Peasy hot dogs page" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Hot dogs</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/easypeasy/detailspage.jpg" alt="Easy Peasy item details" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Item details</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/easypeasy/recentpage.jpg" alt="Easy Peasy recent orders page" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Recent orders</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/easypeasy/orderpage.jpg" alt="Easy Peasy order page" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Order</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/easypeasy/aboutpage.jpg" alt="Easy Peasy about page" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>About</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/easypeasy/profilepage.jpg" alt="Easy Peasy profile page" width="1080" height="2400" loading="lazy" decoding="async" draggable="false"></button><figcaption>Profile</figcaption></figure>
+                      </div>
+                      <div class="g-bar">
+                        <span class="g-count">8 screens</span>
+                        <div class="g-progress"><div class="g-thumb"></div></div>
+                        <div class="g-btns">
+                          <button class="g-btn" type="button" data-dir="-1" aria-label="Previous screens">←</button>
+                          <button class="g-btn" type="button" data-dir="1" aria-label="Next screens">→</button>
                         </div>
                       </div>
                     </div>
                   </div>
                 </div>
               </div>
-            </div>
+            </article>
+
           </div>
+        </div>
 
+        <div class="group reveal">
+          <h3 class="group-title">More projects</h3>
 
+          <div class="proj-list">
 
-          <div class="project-card" onclick="handleCardClick(event, this)">
-            <div class="project-card-header">
-            <div class="project-icon">
-                <img src="images/laptopitravnik/ikonica.png" alt="LaptopiTravnik" icon width="128" height="64">
-              </div>
-              <div class="project-info">
-                <h3>LaptopiTravnik</h3>
-                <div class="project-desc-lines">
-                  <div class="project-desc-line"></div>
-                  <div class="project-desc-line"></div>
-                </div>
-                <div class="project-tags">
-                  <span class="tag">Inkscape</span>
-                  <span class="tag">SketchUp</span>
-                </div>
-              </div>
-              <div class="project-arrow">
-                <i data-lucide="arrow-right" width="20" height="20"></i>
-              </div>
-            </div>
-
-            <div class="project-details">
-              <div class="project-details-inner">
-                <div class="project-details-content">
-                  <div class="project-details-body">
-                    <div class="project-details-text">
+            <article class="proj" id="laptopitravnik">
+              <h4 class="proj-h">
+                <button class="proj-toggle" type="button" aria-expanded="false" aria-controls="panel-laptopitravnik">
+                  <span class="proj-icon"><img src="images/laptopitravnik/ikonica.png" alt="" width="44" height="44"></span>
+                  <span class="proj-text">
+                    <span class="proj-name">LaptopiTravnik</span>
+                    <span class="proj-meta">Inkscape · SketchUp</span>
+                  </span>
+                  <span class="proj-chev" aria-hidden="true"></span>
+                </button>
+              </h4>
+              <div class="proj-panel" id="panel-laptopitravnik">
+                <div class="proj-inner">
+                  <div class="proj-body">
+                    <ul class="tags"><li>Inkscape</li><li>SketchUp</li></ul>
+                    <div class="proj-desc">
                       <p>LaptopiTravnik is a local shop based in Travnik specializing in refurbished laptops. As part of a school project, I was responsible for the visual identity of the business — designing a two-sided promotional brochure that presents the shop's offer in a clean and professional layout, built entirely in Inkscape.</p>
                       <p>Alongside the brochure, I modeled a 3D representation of a ThinkPad laptop in SketchUp, complete with a custom LaptopiTravnik sticker, intended to serve as a visual asset for the brand's promotional materials.</p>
                     </div>
-                    <div class="project-slider-col" onclick="event.stopPropagation()">
-                      <div class="project-slider" data-count="4">
-                        <div class="slider-track-wrapper">
-                          <div class="slider-track">
-                            <img src="images/laptopitravnik/brosuraPrvaStrana.svg" alt="LaptopiTravnik brochure front side" />
-                            <img src="images/laptopitravnik/brosuraDrugaStrana.svg" alt="LaptopiTravnik brochure back side" />
-                            <img src="images/laptopitravnik/laptop1.png" alt="LaptopiTravnik ThinkPad 3D model" />
-                            <img src="images/laptopitravnik/laptop2.png" alt="LaptopiTravnik ThinkPad 3D model keyboard" />
-                          </div>
-                        </div>
-                        <button class="slider-btn prev" onclick="slideMove(event, this, -1)"><i class="fa-solid fa-chevron-left"></i></button>
-                        <button class="slider-btn next" onclick="slideMove(event, this,  1)"><i class="fa-solid fa-chevron-right"></i></button>
-                        <div class="slider-dots">
-                          <div class="slider-dot active" onclick="slideTo(event, this, 0)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 1)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 2)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 3)"></div>
+
+                    <div class="gallery gallery--mixed gallery--single" data-gallery>
+                      <div class="track" role="region" aria-label="LaptopiTravnik images" tabindex="0">
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/laptopitravnik/brosuraPrvaStrana.svg" alt="LaptopiTravnik brochure front side" width="794" height="1041" loading="lazy" decoding="async" draggable="false"></button><figcaption>Brochure, front side</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/laptopitravnik/brosuraDrugaStrana.svg" alt="LaptopiTravnik brochure back side" width="794" height="1041" loading="lazy" decoding="async" draggable="false"></button><figcaption>Brochure, back side</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/laptopitravnik/laptop1.png" alt="LaptopiTravnik ThinkPad 3D model" width="1330" height="1065" loading="lazy" decoding="async" draggable="false"></button><figcaption>ThinkPad 3D model</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/laptopitravnik/laptop2.png" alt="LaptopiTravnik ThinkPad 3D model keyboard" width="1467" height="1097" loading="lazy" decoding="async" draggable="false"></button><figcaption>ThinkPad 3D model, keyboard</figcaption></figure>
+                      </div>
+                      <div class="g-bar">
+                        <span class="g-count">4 images</span>
+                        <div class="g-progress"><div class="g-thumb"></div></div>
+                        <div class="g-btns">
+                          <button class="g-btn" type="button" data-dir="-1" aria-label="Previous images">←</button>
+                          <button class="g-btn" type="button" data-dir="1" aria-label="Next images">→</button>
                         </div>
                       </div>
                     </div>
                   </div>
                 </div>
               </div>
-            </div>
-          </div>
+            </article>
 
-
-          <div class="project-card" onclick="handleCardClick(event, this)">
-            <div class="project-card-header">
-              <div class="project-icon">
-                <i data-lucide="monitor" width="32" height="32"></i>
-              </div>
-              <div class="project-info">
-                <h3>Tvoja Maja</h3>
-                <div class="project-desc-lines">
-                  <div class="project-desc-line"></div>
-                  <div class="project-desc-line"></div>
-                </div>
-                <div class="project-tags">
-                  <span class="tag">React</span>
-                  <span class="tag">Node.js</span>
-                </div>
-              </div>
-              <div class="project-arrow">
-                <i data-lucide="arrow-right" width="20" height="20"></i>
-              </div>
-            </div>
-
-            <a class="project-github-link" href="https://github.com/amel555k/Tvoja-Maja" target="_blank" rel="noopener" onclick="event.stopPropagation()">
-              <i class="fa-brands fa-github"></i> View on GitHub
-            </a>
-
-            <div class="project-details">
-              <div class="project-details-inner">
-                <div class="project-details-content">
-                  <div class="project-details-body">
-                    <div class="project-details-text">
+            <article class="proj" id="tvojamaja">
+              <h4 class="proj-h">
+                <button class="proj-toggle" type="button" aria-expanded="false" aria-controls="panel-tvojamaja">
+                  <span class="proj-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+                  </span>
+                  <span class="proj-text">
+                    <span class="proj-name">Tvoja Maja</span>
+                    <span class="proj-meta">React · Node.js</span>
+                  </span>
+                  <span class="proj-chev" aria-hidden="true"></span>
+                </button>
+              </h4>
+              <div class="proj-panel" id="panel-tvojamaja">
+                <div class="proj-inner">
+                  <div class="proj-body">
+                    <ul class="tags"><li>React</li><li>Node.js</li></ul>
+                    <div class="proj-desc">
                       <p>Tvoja Maja is a web-based clothing store built around a simple and intuitive shopping experience. Customers can browse available t-shirts, hoodies, and polo shirts, customize their order through a dedicated editor, and submit it with ease. Each registered user has access to their own profile where they can review past orders, while a contact form allows them to leave feedback or suggestions directly to the team.</p>
                       <p>On the administrative side, the app includes a fully featured admin panel that provides an overview of all placed orders along with key order statistics. Admins can monitor and update the availability status of individual items and read messages submitted by users — giving full control over both inventory and customer communication.</p>
                     </div>
-                    <div class="project-slider-col" onclick="event.stopPropagation()">
-                      <div class="project-slider" data-count="5">
-                        <div class="slider-track-wrapper">
-                          <div class="slider-track">
-                            <img src="images/tvojamaja/homepage1Desktop.png" alt="Tvoja Maja homepage" />
-                            <img src="images/tvojamaja/editorpage.png" alt="Tvoja Maja cloth editor" />
-                            <img src="images/tvojamaja/adminpanel1Desktop.png" alt="Tvoja Maja adminpanel order list" />
-                            <img src="images/tvojamaja/adminpanel2Desktop.png" alt="Tvoja Maja items in storage" />
-                            <img src="images/tvojamaja/adminpanel3Desktop.png" alt="Tvoja Maja analytics" />
-                          </div>
-                        </div>
-                        <button class="slider-btn prev" onclick="slideMove(event, this, -1)"><i class="fa-solid fa-chevron-left"></i></button>
-                        <button class="slider-btn next" onclick="slideMove(event, this,  1)"><i class="fa-solid fa-chevron-right"></i></button>
-                        <div class="slider-dots">
-                          <div class="slider-dot active" onclick="slideTo(event, this, 0)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 1)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 2)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 3)"></div>
-                          <div class="slider-dot"        onclick="slideTo(event, this, 4)"></div>
+                    <a class="btn btn--sm proj-link" href="https://github.com/amel555k/Tvoja-Maja" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a>
+
+                    <div class="gallery gallery--wide gallery--single" data-gallery>
+                      <div class="track" role="region" aria-label="Tvoja Maja screenshots" tabindex="0">
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/tvojamaja/homepage1Desktop.png" alt="Tvoja Maja homepage" width="1920" height="1040" loading="lazy" decoding="async" draggable="false"></button><figcaption>Homepage</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/tvojamaja/editorpage.png" alt="Tvoja Maja cloth editor" width="1920" height="935" loading="lazy" decoding="async" draggable="false"></button><figcaption>Cloth editor</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/tvojamaja/adminpanel1Desktop.png" alt="Tvoja Maja admin panel order list" width="1920" height="1039" loading="lazy" decoding="async" draggable="false"></button><figcaption>Admin panel, order list</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/tvojamaja/adminpanel2Desktop.png" alt="Tvoja Maja items in storage" width="1920" height="1041" loading="lazy" decoding="async" draggable="false"></button><figcaption>Items in storage</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/tvojamaja/adminpanel3Desktop.png" alt="Tvoja Maja analytics" width="1920" height="1040" loading="lazy" decoding="async" draggable="false"></button><figcaption>Analytics</figcaption></figure>
+                      </div>
+                      <div class="g-bar">
+                        <span class="g-count">5 screens</span>
+                        <div class="g-progress"><div class="g-thumb"></div></div>
+                        <div class="g-btns">
+                          <button class="g-btn" type="button" data-dir="-1" aria-label="Previous screens">←</button>
+                          <button class="g-btn" type="button" data-dir="1" aria-label="Next screens">→</button>
                         </div>
                       </div>
                     </div>
                   </div>
                 </div>
               </div>
-            </div>
-          </div>
+            </article>
 
-            <div class="project-card" onclick="handleCardClick(event, this)">
-            <div class="project-card-header">
-              <div class="project-icon">
-                <i data-lucide="smartphone" width="32" height="32"></i>
+            <article class="proj" id="oldgram">
+              <div class="proj-row">
+                <span class="proj-icon">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
+                </span>
+                <span class="proj-text">
+                  <span class="proj-name">Oldgram</span>
+                  <span class="proj-meta"><span class="badge">In progress</span> Kotlin · Jetpack Compose</span>
+                </span>
+                <a class="proj-gh" href="https://github.com/amel555k/Oldgram" target="_blank" rel="noopener" aria-label="Oldgram on GitHub"><i class="fa-brands fa-github"></i></a>
               </div>
-              <div class="project-info">
-                <h3>Oldgram</h3>
-                <div class="project-desc-lines">
-                  <div class="project-desc-line"></div>
-                  <div class="project-desc-line"></div>
-                </div>
-                <div class="project-tags">
-                  <span class="tag">Kotlin</span>
-                  <span class="tag">Jetpack Compose</span>
-                </div>
+            </article>
+
+            <article class="proj" id="makeitreal">
+              <div class="proj-row">
+                <span class="proj-icon">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
+                </span>
+                <span class="proj-text">
+                  <span class="proj-name">MakeItReal</span>
+                  <span class="proj-meta"><span class="badge">In progress</span> Kotlin · MapTiler · AR</span>
+                </span>
+                <a class="proj-gh" href="https://github.com/amel555k/MakeItReal" target="_blank" rel="noopener" aria-label="MakeItReal on GitHub"><i class="fa-brands fa-github"></i></a>
               </div>
-              <div class="project-arrow">
-                <i data-lucide="arrow-right" width="20" height="20"></i>
-              </div>
-            </div>
+            </article>
 
-            <a class="project-github-link" href="https://github.com/amel555k/Oldgram" target="_blank" rel="noopener" onclick="event.stopPropagation()">
-              <i class="fa-brands fa-github"></i> View on GitHub
-            </a>
-
-            <div class="project-details">
-              <div class="project-details-inner">
-                <div class="project-details-content">
-                  <div class="project-details-body">
-                    <div class="project-details-text">
-                      <p>In progress...</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-
-          
-
-          <div class="project-card" onclick="handleCardClick(event, this)">
-            <div class="project-card-header">
-              <div class="project-icon">
-                <i data-lucide="smartphone" width="32" height="32"></i>
-              </div>
-              <div class="project-info">
-                <h3>MakeItReal</h3>
-                <div class="project-desc-lines">
-                  <div class="project-desc-line"></div>
-                  <div class="project-desc-line"></div>
-                </div>
-                <div class="project-tags">
-                  <span class="tag">Kotlin</span>
-                  <span class="tag">Jetpack Compose</span>
-                  <span class="tag">MapTiler</span>
-                  <span class="tag">AR</span>
-                </div>
-              </div>
-              <div class="project-arrow">
-                <i data-lucide="arrow-right" width="20" height="20"></i>
-              </div>
-            </div>
-
-            <a class="project-github-link" href="https://github.com/amel555k/MakeItReal" target="_blank" rel="noopener" onclick="event.stopPropagation()">
-              <i class="fa-brands fa-github"></i> View on GitHub
-            </a>
-
-            <div class="project-details">
-              <div class="project-details-inner">
-                <div class="project-details-content">
-                  <div class="project-details-body">
-                    <div class="project-details-text">
-                      <p>In progress...</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        
-
-        </div>
-      </section>
-
-          <section id="skills">
-        <span class="section-label">What I use</span>
-        <h2 class="section-title">Skills</h2>
-        <hr class="section-divider" />
-        <div class="skills-grid fade-in">
-          <div class="skill-chip"><i class="devicon-csharp-plain colored"></i> C#</div>
-          <div class="skill-chip"><i class="devicon-kotlin-plain colored"></i> Kotlin</div>
-          <div class="skill-chip"><i class="devicon-figma-plain colored"></i> Figma</div>
-          <div class="skill-chip"><i class="devicon-firebase-plain colored"></i> Firebase</div>
-          <div class="skill-chip"><i class="devicon-python-plain colored"></i> Python</div>
-          <div class="skill-chip"><i class="devicon-react-original colored"></i> React</div>
-          <div class="skill-chip"><i class="devicon-javascript-plain colored"></i> JavaScript</div>
-          <div class="skill-chip"><i class="devicon-nodejs-plain colored"></i> Node.js</div>
-          <div class="skill-chip"><i class="devicon-linux-plain"></i> Linux</div>
-          <div class="skill-chip"><i class="devicon-git-plain colored"></i> Git</div>
-        </div>
-      </section>
-
-      <section id="about">
-        <span class="section-label">A bit more</span>
-        <h2 class="section-title">About Me</h2>
-        <hr class="section-divider" />
-        <div class="about-grid fade-in">
-          <div class="about-text">
-            <p>
-              I'm a third-year Software Engineering student from Travnik, Bosnia, currently
-              studying at the university in Zenica. Coming from a small city, I've always been
-              driven by curiosity and a passion for building things that actually work and look great.
-            </p>
-            <p>
-              I have a particular interest in mobile app design and development, though at the core
-              of everything I do lies a strong preference for backend logic and well-structured
-              functionality. I enjoy thinking through how systems work under the hood just as much
-              as crafting a clean user interface.
-            </p>
-            <p>
-              When I'm not writing code, you'll find me outdoors — whether that's cycling through
-              the countryside, hitting the gym, or simply enjoying what nature around Travnik has
-              to offer.
-            </p>
           </div>
         </div>
-      </section>
 
-      <section id="contact" style="padding-bottom: 6rem;">
-        <span class="section-label">Get in touch</span>
-        <h2 class="section-title">Let's work together</h2>
-        <hr class="section-divider" />
-        <div class="contact-card fade-in">
-          <div class="contact-icon-wrap">
-            <i data-lucide="user-circle-2" width="36" height="36"></i>
-          </div>
-          <div class="contact-text">
-            <a href="mailto:amel.kolasevic.24@size.ba" class="btn-primary">
-              Contact Me <i data-lucide="arrow-right" width="16" height="16"></i>
-            </a>
-          </div>
-        </div>
-      </section>
-
-    </main>
-
-    <footer>
-      <div class="footer-inner">
-        <div class="footer-socials">
-          <a class="social-link" href="https://github.com/amel555k" target="_blank" rel="noopener" aria-label="GitHub">
-            <i class="fa-brands fa-github"></i>
-          </a>
-          <a class="social-link" href="https://www.linkedin.com/in/amel-kolasevi%C4%87-7a7657359/" target="_blank" rel="noopener" aria-label="LinkedIn">
-            <i class="fa-brands fa-linkedin"></i>
-          </a>
-          <a class="social-link" href="mailto:amel.kolasevic.24@size.ba" aria-label="Email">
-            <i class="fa-solid fa-envelope"></i>
-          </a>
-        </div>
-        <p class="footer-copy">© 2026 Amel Kolasević. All rights reserved.</p>
       </div>
-    </footer>
+    </section>
 
-    <button class="scroll-top" id="scrollTopBtn" aria-label="Back to top">
-      <i data-lucide="chevron-up" width="20" height="20"></i>
-    </button>
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="label">What I use</span>
+          <h2 class="section-title">Skills</h2>
+        </div>
+        <ul class="skills reveal">
+          <li><i class="devicon-csharp-plain"></i>C#</li>
+          <li><i class="devicon-kotlin-plain"></i>Kotlin</li>
+          <li><i class="devicon-figma-plain"></i>Figma</li>
+          <li><i class="devicon-firebase-plain"></i>Firebase</li>
+          <li><i class="devicon-python-plain"></i>Python</li>
+          <li><i class="devicon-react-original"></i>React</li>
+          <li><i class="devicon-javascript-plain"></i>JavaScript</li>
+          <li><i class="devicon-nodejs-plain"></i>Node.js</li>
+          <li><i class="devicon-linux-plain"></i>Linux</li>
+          <li><i class="devicon-git-plain"></i>Git</li>
+        </ul>
+      </div>
+    </section>
 
-    <script src="main.js"></script>
-  </body>
-  </html>
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="label">A bit more</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+        <div class="about reveal">
+          <p>I'm a third-year Software Engineering student from Travnik, Bosnia & Herzegovina, currently studying at the university in Zenica. Coming from a small city, I've always been driven by curiosity and a passion for building things that actually work and look great.</p>
+          <p>I have a particular interest in mobile app design and development, though at the core of everything I do lies a strong preference for backend logic and well-structured functionality. I enjoy thinking through how systems work under the hood just as much as crafting a clean user interface.</p>
+          <p>When I'm not writing code, you'll find me outdoors — whether that's cycling through the countryside, hitting the gym, or simply enjoying what nature around Travnik has to offer.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="label">Get in touch</span>
+          <h2 class="section-title">Let's work together</h2>
+        </div>
+        <div class="reveal">
+          <a class="contact-email" href="mailto:amel.kolasevic.24@size.ba">amel.kolasevic.24@size.ba</a>
+          <div class="contact-actions">
+            <a class="btn btn--accent" href="mailto:amel.kolasevic.24@size.ba">
+              <i class="fa-solid fa-envelope"></i> Contact Me
+            </a>
+            <button class="btn" type="button" data-copy="amel.kolasevic.24@size.ba">
+              <i class="fa-regular fa-copy"></i> Copy email
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Amel Kolasević. All rights reserved.</span>
+      <div class="footer-socials">
+        <a class="social-link" href="https://github.com/amel555k" target="_blank" rel="noopener" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a class="social-link" href="https://www.linkedin.com/in/amel-kolasevi%C4%87-7a7657359/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+        <a class="social-link" href="mailto:amel.kolasevic.24@size.ba" aria-label="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+    <div class="lb-top">
+      <span id="lbCount"></span>
+      <button class="lb-btn lb-close" type="button" aria-label="Close">✕</button>
+    </div>
+    <div class="lb-stage"><img id="lbImg" alt=""></div>
+    <div class="lb-bar">
+      <button class="lb-btn lb-prev" type="button" aria-label="Previous image">←</button>
+      <span class="lb-cap" id="lbCap"></span>
+      <button class="lb-btn lb-next" type="button" aria-label="Next image">→</button>
+    </div>
+  </dialog>
+
+  <script src="main.js"></script>
+</body>
+</html>
