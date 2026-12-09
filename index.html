@@ -343,6 +343,52 @@
 
           <div class="proj-list">
 
+            <article class="proj" id="perftest">
+              <h4 class="proj-h">
+                <button class="proj-toggle" type="button" aria-expanded="false" aria-controls="panel-perftest">
+                  <span class="proj-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><rect x="7" y="12" width="3" height="6"/><rect x="12" y="9" width="3" height="9"/><rect x="17" y="6" width="3" height="12"/></svg>
+                  </span>
+                  <span class="proj-text">
+                    <span class="proj-name">PerfTest</span>
+                    <span class="proj-meta">Java · Spring Boot · PostgreSQL · Docker · k6 · Grafana</span>
+                  </span>
+                  <span class="proj-chev" aria-hidden="true"></span>
+                </button>
+              </h4>
+              <div class="proj-panel" id="panel-perftest">
+                <div class="proj-inner">
+                  <div class="proj-body">
+                    <ul class="tags"><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>Docker</li><li>k6</li><li>Grafana</li></ul>
+                    <div class="proj-desc">
+                      <p>PerfTest is a benchmark project that compares the same application built three times, in Spring Boot, Python and C#, all using the same database. Every version offers exactly the same features and is tested in the same way with the same resources, so the comparison stays fair.</p>
+                      <p>I built the complete Spring Boot version myself, including browsing and searching products and placing orders with stock checks. The tests measure how each version handles browsing, searching, grouping by category and many people ordering at once, and the results are shown in Grafana.</p>
+                    </div>
+                    <a class="btn btn--sm proj-link" href="https://github.com/amel555k/PerfTest" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a>
+
+                    <div class="gallery gallery--wide gallery--single" data-gallery>
+                      <div class="track" role="region" aria-label="PerfTest Grafana screenshots" tabindex="0">
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/perftest/01_ukupni_zahtjevi_1cpu.png" alt="PerfTest ukupni zahtjevi na 1 CPU" width="1200" height="720" loading="lazy" decoding="async" draggable="false"></button><figcaption>Total requests, 1 CPU</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/perftest/02_ukupni_zahtjevi_2cpu.png" alt="PerfTest ukupni zahtjevi na 2 CPU" width="1200" height="720" loading="lazy" decoding="async" draggable="false"></button><figcaption>Total requests, 2 CPU</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/perftest/03_ukupni_zahtjevi_4cpu.png" alt="PerfTest ukupni zahtjevi na 4 CPU" width="1200" height="720" loading="lazy" decoding="async" draggable="false"></button><figcaption>Total requests, 4 CPU</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/perftest/04_rps_po_cpu.png" alt="PerfTest request per second po CPU" width="1200" height="720" loading="lazy" decoding="async" draggable="false"></button><figcaption>Requests per second by CPU</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/perftest/05_p95_latencija_po_cpu.png" alt="PerfTest p95 latencija po CPU" width="1200" height="720" loading="lazy" decoding="async" draggable="false"></button><figcaption>P95 latency by CPU</figcaption></figure>
+                        <figure class="shot"><button class="shot-btn" type="button"><img src="images/perftest/06_vremenski_trend_rps_2cpu.png" alt="PerfTest vremenski trend RPS na 2 CPU" width="1200" height="720" loading="lazy" decoding="async" draggable="false"></button><figcaption>RPS trend over time, 2 CPU</figcaption></figure>
+                      </div>
+                      <div class="g-bar">
+                        <span class="g-count">6 screens</span>
+                        <div class="g-progress"><div class="g-thumb"></div></div>
+                        <div class="g-btns">
+                          <button class="g-btn" type="button" data-dir="-1" aria-label="Previous screens">←</button>
+                          <button class="g-btn" type="button" data-dir="1" aria-label="Next screens">→</button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
             <article class="proj" id="laptopitravnik">
               <h4 class="proj-h">
                 <button class="proj-toggle" type="button" aria-expanded="false" aria-controls="panel-laptopitravnik">
